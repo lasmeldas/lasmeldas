@@ -156,19 +156,20 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>📋 <a href="https://github.com/lasmeldas/SprintPulse">SprintPulse</a></h3>
-      <p><em>Agile Project Management & Developer Sprint Velocity Engine</em></p>
+      <h3>🚀 <a href="https://github.com/lasmeldas/HireTrack">HireTrack</a></h3>
+      <p><em>Production-Grade Job Application Tracker & Analytics REST API</em></p>
       <ul>
-        <li>Lightweight CLI & REST API for tracking sprints, tasks, and team story points.</li>
-        <li>Calculates real-time Burndown charts, sprint completion velocity, and blockage alerts.</li>
-        <li>Integrates directly with Git commits and branch workflows for automated status changes.</li>
-        <li>Exportable sprint retrospectives and executive velocity summaries.</li>
+        <li>Full CRUD for applications, companies, and multi-round interview pipelines.</li>
+        <li>JWT authentication with token blacklisting, rate limiting, and per-user data isolation.</li>
+        <li>Analytics engine: conversion funnel, weekly/monthly trends, salary &amp; referral ROI insights.</li>
+        <li>Auto-generated OpenAPI 3.0 Swagger/ReDoc docs, Docker Compose (PostgreSQL), and 40+ pytest tests.</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/Project_Management-0052CC?style=flat-square&logo=jira&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/Agile_Scrum-2684FF?style=flat-square" />
-        <img src="https://img.shields.io/badge/REST_API-005571?style=flat-square" />
+        <img src="https://img.shields.io/badge/Django_4.2-092E20?style=flat-square&logo=django&logoColor=white" />
+        <img src="https://img.shields.io/badge/DRF-red?style=flat-square" />
+        <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT_Auth-000000?style=flat-square&logo=json-web-tokens&logoColor=white" />
       </p>
     </td>
   </tr>
