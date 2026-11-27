@@ -14,6 +14,7 @@
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)
   [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarekegnbamlak@gmail.com)
   [![EthioPost Live Demo](https://img.shields.io/badge/Live%20Demo-EthioPost%20ELMS-2C2E7B?style=for-the-badge&logo=vercel&logoColor=F8AC19)](https://ethiopost-library.vercel.app)
+  [![HireTrack Live API](https://img.shields.io/badge/Live%20API-HireTrack-092E20?style=for-the-badge&logo=vercel&logoColor=white)](https://hiretrack-api-five.vercel.app)
   [![3D Portfolio](https://img.shields.io/badge/3D%20Portfolio-Live-00ffa3?style=for-the-badge&logo=threedotjs&logoColor=black)](https://lasmeldas.github.io/cyber-portfolio-3d/)
   [![Recommendation Letter](https://img.shields.io/badge/Official%20Letter-EthioPost%20Recommendation-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](assets/ethiopost-recommendation-letter.pdf)
 
@@ -49,6 +50,7 @@
 | [**devtoolbox**](https://github.com/lasmeldas/devtoolbox): 8 browser tools, 0 dependencies, 69 tests | [**ml-from-scratch**](https://github.com/lasmeldas/ml-from-scratch): 8 NumPy algorithms, 161 tests, checked against scikit-learn | [**authwatch**](https://github.com/lasmeldas/authwatch): SSH brute-force detection from auth logs |
 | [**ELMS**](https://ethiopost-library.vercel.app): library management system built at EthioPost | [**PhishGuard-AI**](https://github.com/lasmeldas/PhishGuard-AI): phishing URL classifier behind a FastAPI service | [**passguard**](https://github.com/lasmeldas/passguard): offline password analyzer with a private breach check |
 | [**3D portfolio**](https://lasmeldas.github.io/cyber-portfolio-3d/): Three.js, no framework | | [**SentinelScan**](https://github.com/lasmeldas/SentinelScan): async port scanner and TLS audit |
+| [**HireTrack**](https://hiretrack-api-five.vercel.app): Job Application Tracker REST API (DRF + JWT + Analytics) | | |
 
 ---
 
@@ -159,6 +161,7 @@
       <h3>🚀 <a href="https://github.com/lasmeldas/HireTrack">HireTrack</a></h3>
       <p><em>Production-Grade Job Application Tracker & Analytics REST API</em></p>
       <ul>
+        <li><b>Live API (Swagger)</b>: <a href="https://hiretrack-api-five.vercel.app">hiretrack-api-five.vercel.app</a></li>
         <li>Full CRUD for applications, companies, and multi-round interview pipelines.</li>
         <li>JWT authentication with token blacklisting, rate limiting, and per-user data isolation.</li>
         <li>Analytics engine: conversion funnel, weekly/monthly trends, salary &amp; referral ROI insights.</li>
