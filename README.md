@@ -15,7 +15,7 @@
   [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tarekegnbamlak@gmail.com)
   [![EthioPost Live Demo](https://img.shields.io/badge/Live%20Demo-EthioPost%20ELMS-2C2E7B?style=for-the-badge&logo=vercel&logoColor=F8AC19)](https://ethiopost-library.vercel.app)
   [![HireTrack Live API](https://img.shields.io/badge/Live%20API-HireTrack-092E20?style=for-the-badge&logo=vercel&logoColor=white)](https://hiretrack-api-five.vercel.app)
-  [![3D Portfolio](https://img.shields.io/badge/3D%20Portfolio-Live-00ffa3?style=for-the-badge&logo=threedotjs&logoColor=black)](https://lasmeldas.github.io/cyber-portfolio-3d/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-Live-00ffa3?style=for-the-badge&logo=threedotjs&logoColor=black)](https://lasmeldas.github.io/cyber-portfolio-3d/)
   [![Recommendation Letter](https://img.shields.io/badge/Official%20Letter-EthioPost%20Recommendation-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](assets/ethiopost-recommendation-letter.pdf)
 
 </div>
@@ -34,7 +34,7 @@
 
 <p align="center">
   <a href="https://lasmeldas.github.io/threat-globe-3d/"><b>🌍 Threat Globe (live)</b></a> &nbsp;·&nbsp;
-  <a href="https://lasmeldas.github.io/cyber-portfolio-3d/"><b>🧊 3D Portfolio (live)</b></a> &nbsp;·&nbsp;
+  <a href="https://lasmeldas.github.io/cyber-portfolio-3d/"><b>🧊 Portfolio (live)</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/lasmeldas/authwatch">🔎 authwatch</a> &nbsp;·&nbsp;
   <a href="https://github.com/lasmeldas/passguard">🔐 passguard</a> &nbsp;·&nbsp;
   <a href="https://github.com/lasmeldas/ml-from-scratch">🧠 ml-from-scratch</a> &nbsp;·&nbsp;
