@@ -49,7 +49,7 @@
 | --- | --- | --- |
 | [**devtoolbox**](https://github.com/lasmeldas/devtoolbox): 8 browser tools, 0 dependencies, 69 tests | [**ml-from-scratch**](https://github.com/lasmeldas/ml-from-scratch): 8 NumPy algorithms, 161 tests, checked against scikit-learn | [**authwatch**](https://github.com/lasmeldas/authwatch): SSH brute-force detection from auth logs |
 | [**ELMS**](https://ethiopost-library.vercel.app): library management system built at EthioPost | [**PhishGuard-AI**](https://github.com/lasmeldas/PhishGuard-AI): phishing URL classifier behind a FastAPI service | [**passguard**](https://github.com/lasmeldas/passguard): offline password analyzer with a private breach check |
-| [**3D portfolio**](https://lasmeldas.github.io/cyber-portfolio-3d/): Three.js, no framework | | [**SentinelScan**](https://github.com/lasmeldas/SentinelScan): async port scanner and TLS audit |
+| [**Portfolio**](https://lasmeldas.github.io/cyber-portfolio-3d/): Three.js, no framework | | [**SentinelScan**](https://github.com/lasmeldas/SentinelScan): async port scanner and TLS audit |
 | [**HireTrack**](https://hiretrack-api-five.vercel.app): Job Application Tracker REST API (DRF + JWT + Analytics) | | |
 
 ---
